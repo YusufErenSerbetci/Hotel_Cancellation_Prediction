@@ -1,0 +1,43 @@
+Feature,Importance
+cat__country_PRT,0.12132235855186893
+cat__deposit_type_Non Refund,0.11859968683749848
+num__lead_time,0.11618057105720907
+cat__deposit_type_No Deposit,0.10754236042334758
+num__total_of_special_requests,0.06567438503648257
+cat__market_segment_Online TA,0.04985584521445396
+num__required_car_parking_spaces,0.0454953554392304
+num__previous_cancellations,0.0418392779447029
+cat__agent_9.0,0.03455648355052035
+num__adr,0.029034615419833636
+cat__customer_type_Transient,0.026849091723937023
+num__arrival_date_year,0.025391591799537157
+cat__customer_type_Transient-Party,0.01873698877870624
+cat__market_segment_Offline TA/TO,0.018561502055008453
+num__arrival_date_week_number,0.01772255745573883
+cat__agent_240.0,0.01686346593317443
+cat__market_segment_Groups,0.01225587680589554
+num__arrival_date_day_of_month,0.011629665473996248
+num__stays_in_week_nights,0.011242099797586025
+cat__distribution_channel_TA/TO,0.00900350659205052
+cat__agent_7.0,0.008776591900535842
+num__stays_in_weekend_nights,0.008276448929228443
+cat__market_segment_Direct,0.007906075383489412
+cat__country_GBR,0.007870225933462462
+cat__hotel_Resort Hotel,0.007163245526440535
+cat__distribution_channel_Direct,0.006962317148360439
+cat__hotel_City Hotel,0.006955879222576869
+num__adults,0.006427020615608629
+num__previous_bookings_not_canceled,0.006234074143014922
+cat__country_FRA,0.006080140001533394
+cat__country_DEU,0.004866122949943702
+cat__agent_241.0,0.003154120189252962
+cat__agent_1.0,0.0031108339067229397
+num__is_repeated_guest,0.0029089915063773646
+cat__country_ESP,0.0028679139287710125
+cat__distribution_channel_Corporate,0.002541297384485902
+cat__reserved_room_type_A,0.0023793854864184007
+cat__market_segment_Corporate,0.002084575761874532
+cat__customer_type_Contract,0.0020350079409919303
+cat__agent_28.0,0.001476183358404199
+cat__agent_14.0,0.001126119275313081
+cat__agent_19.0,0.0004401436164147581
